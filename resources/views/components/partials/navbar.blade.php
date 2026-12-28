@@ -16,6 +16,8 @@
            href="{{ route('mahasiswa') }}">Mahasiswa</a>
         <a @class(['nav-link', 'active' => request()->routeIs('kontak')])
            href="{{ route('kontak') }}">Kontak</a>
+        <a @class(['nav-link', 'active' => request()->routeIs('students.*')])
+           href="{{ route('students.index') }}">Kelola Data</a>
         <a @class(['nav-link', 'active' => request()->routeIs('kegiatan')])
            href="{{ route('kegiatan') }}">Kegiatan</a>
       </div>
